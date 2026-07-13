@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitchenspin — Support</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #FBF5EC;
+    --ink: #2B2018;
+    --ink-secondary: #6E5F52;
+    --accent: #C43A22;
+    --border: rgba(43,32,24,0.12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1C1712;
+      --ink: #F3EADB;
+      --ink-secondary: #C7B8A8;
+      --accent: #E88866;
+      --border: rgba(255,255,255,0.14);
+    }
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  h1 {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 4px;
+  }
+  .meta {
+    color: var(--ink-secondary);
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+  h2 {
+    font-size: 20px;
+    font-weight: 800;
+    margin-top: 40px;
+    margin-bottom: 12px;
+  }
+  p, li {
+    font-size: 16px;
+    color: var(--ink);
+  }
+  ul {
+    padding-left: 20px;
+  }
+  li {
+    margin-bottom: 10px;
+  }
+  .contact {
+    background: rgba(196,58,34,0.08);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-top: 16px;
+  }
+  .contact p {
+    margin: 0;
+  }
+  a {
+    color: var(--accent);
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Kitchenspin Support</h1>
+  <p class="meta">Formerly "Gin Arai"</p>
+
+  <h2>Common questions</h2>
+  <ul>
+    <li><strong>Import didn't pick up the right ingredients or steps.</strong> Import quality depends on the source — recipe websites with structured data usually come through cleanly, while Instagram/TikTok/Facebook shares and scanned photos are rougher. Everything is editable on the confirm screen before it saves, and after saving from the dish's edit button.</li>
+    <li><strong>Sharing from another app doesn't seem to do anything.</strong> After tapping Share → Kitchenspin from Instagram/TikTok/Facebook/Safari, give it a moment — it copies the link over and opens Kitchenspin automatically to finish the import.</li>
+    <li><strong>I deleted the app and lost my saved dishes.</strong> Kitchenspin currently stores everything only on your device — deleting the app deletes that data too. iCloud sync (so your collection survives reinstalls and follows you across devices) is planned for a future update.</li>
+    <li><strong>The OCR photo scan misread some text.</strong> Photo scanning works best on clear, well-lit printed text (menus, recipe cards, cookbook pages) — handwriting isn't reliably supported. You can always fix any misread text before saving.</li>
+  </ul>
+
+  <h2>Still need help?</h2>
+  <div class="contact">
+    <p>Email <a href="mailto:nathaponus@gmail.com">nathaponus@gmail.com</a> and I'll get back to you.</p>
+  </div>
+</main>
+</body>
+</html>
